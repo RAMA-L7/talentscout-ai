@@ -1,0 +1,11 @@
+# TalentScout AI
+
+> Offline hybrid-semantic AI recruitment decision system with explainable scoring.
+
+- **Repository:** https://github.com/RAMA-L7/talentscout-ai
+- **Live Demo:** https://talentscout-ai-logucneci4dfrxsxq3ypu4.streamlit.app/
+- **Author Portfolio:** https://rama-l7.github.io/portfolio/
+
+## Overview
+
+- Parses job descriptions and text/PDF resumes offline using sentence-transformers (`all-MiniLM-L6-v2`) and spaCy NLP, delivering weighted skill/interest scoring, skill-gap explanations, and hiring verdicts with zero external API keys.
